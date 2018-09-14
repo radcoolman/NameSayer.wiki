@@ -1,6 +1,6 @@
 # What is the NameSayer app?
 
-![](https://github.com/radcoolman/NameSayerActual/blob/master/wiki-images/namewrongmeme.png)
+![](https://github.com/radcoolman/NameSayer/blob/master/wiki-images/namewrongmeme.png)
 
 
 Have you ever had the problem of trying to pronounce a name, but it turns out that you pronounce it wrong and you dishonor both yourself and the person you're trying to pronounce the name of?
